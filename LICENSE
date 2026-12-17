@@ -1,0 +1,36 @@
+MIT License
+
+Copyright (c) 2026 heartforestlab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Additional notes / 附加声明
+
+1. Attribution request / 署名请求：本仓库为公开文档整理，转载、二次整理或引用时请注明出处
+   （@heartforestlab 与原仓库链接），并保留本声明。此请求不构成 MIT 授权的附加限制，
+   属于社区约定。
+2. Third-party content / 第三方内容：文中提及的每个模型、仓库、榜单与其许可，
+   版权与商标归各自作者所有；本仓库仅作文档与索引，不托管任何模型权重，
+   也不主张任何权利或代表背书。各模型的实际使用条件以其官方模型卡与 LICENSE 为准。
+3. Accuracy / 时效说明：模型版本、参数规模、榜单分数与 Star 数均为 2026 年 12 月快照，
+   可能随时变化；商用决策请以官方一手资料为准，本仓库不提供法律意见。
+4. Disclaimer / 免责声明：本仓库仅作学习与工程参考，作者不对依据本文做出的商用决策、
+   许可判断或由此产生的任何损失承担责任。
